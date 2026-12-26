@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 20px;
+            margin-right: 10px;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <headr>
+        <h1>Welcome to my Site</h1>
+        <h2>Muna Profile</h2>
+    </headr>
+    <nav><a href="#home">Home</a><a href="#home">About</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+    </nav>
+    <section id="home">
+        <h2><u>Home</u></h2>
+        <p>I am <b>Muna</b> Studying <strong>Currently</strong> AI bootcamp</p>
+        <p>Muna Books <i>Price</i> <em>100$</em> <del>100$</del> <span>50$</span> </p>
+    </section>
+    <hr>
+    <section id="about">
+        <h2><u>About</u></h2>
+        <label>Start with Quran</label>
+        <br>
+        <audio controls>
+            <source src="../audio/001.mp3">
+        </audio>
+    </section>
+    <hr>
+    <section id="work">
+        <h2><u>Work</u></h2>
+        <p> Study with 5 team members</p>
+        <a href="https://github.com/MunaHussien" target="_blank">My GitHub</a>
+        <br>
+        <br>
+        <a href="https://www.youtube.com/" target="_blank">Youtube</a>
+        <br>
+        <br>
+        <a href="https://www.udemy.com/" target="_blank">Udemy</a>
+        <br>
+
+    </section>
+    <hr>
+    <section id="resume">
+
+        <h2><u>Resume</u></h2><br>
+        <table border="1">
+            <thead>
+                <tr>
+                    <td>No.</td>
+                    <td>Certificate</td>
+                    <td>Year</td>
+                    <td>Degree</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>BSc</td>
+                    <td>2020</td>
+                    <td>4.50</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Deploma</td>
+                    <td>2009</td>
+                    <td>5.00</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Diploma</td>
+                    <td>2011</td>
+                    <td>5.00</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Diploma</td>
+                    <td>Design</td>
+                    <td>4.90</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <hr>
+    <section id="contact">
+        <h2><u>Contact Me</u></h2>
+        <form>
+            <label>Name:</label>
+            <input type="text" required>
+            <br><br>
+            <label>Address:</label>
+            <input type="text">
+            <br><br>
+            <label>email</label>
+            <input type="email" placeholder="Muna@gmail.com">
+            <br><br>
+            <label>Password</label>
+            <input type="password">
+            <br><br>
+            <label>Phone Number</label>
+            <input type="text" pattern="219[0-9]{6}" title="write a number">
+            <br><br>
+            <label>Age</label>
+            <input type="number" min="18" max="70" required>
+            <br><br>
+            <label>Date</label>
+            <input type="date">
+            <br><br>
+            <label>Gender</label>
+            <label>Female</label>
+            <input type="radio" name="gender">
+            <label>Male</label>
+            <input type="radio" name="gender">
+            <br><br>
+            <label>Skills</label>
+            <br><br>
+            <input type="checkbox">
+            <label>HTML</label>
+            <br><br>
+            <input type="checkbox">
+            <label>CSS</label>
+            <br><br>
+            <input type="checkbox">
+            <label>JS</label>
+            <br><br>
+            <input type="checkbox">
+            <label>SQL</label>
+            <br><br>
+            <label>Choose From List </label>
+            <select>
+                <option>KSA</option>
+                <option>Egypt</option>
+                <option>Tunisia</option>
+                <option>Eritrea</option>
+            </select>
+            <br><br>
+            <textarea rows="5" cols="30" placeholder="Write your message">
+        </textarea>
+            <br><br>
+            <button type="submit">Submit</button>
+            <button type="reset" disabled>Cancel</button>
+        </form>
+    </section>
+
+</body>
+
+</html>
